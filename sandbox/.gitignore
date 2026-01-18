@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# Django
+*.sqlite3
+db.sqlite
+db.sqlite3
+media/
+staticfiles/
+/assets/
+/public/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.*~
+.~lock.*
+.project
+.pydevproject
+.settings
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node
+node_modules/
+
+# Testing
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.noseids
+coverage.xml
+violations.txt
+nosetests.xml
+.cache/
+.tox/
+
+# Logs
+*.log
+logs/
+
+# Whoosh index
+whoosh_index/
+
+# Local settings
+settings_local.py
+
+# Vagrant
+.vagrant
+
+# IDE language version files
+.python-version
+
+# Mac/Windows
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,224 @@
+{% load i18n %}
+{% load static %}
+{# TechHaven - Professional Footer #}
+<footer class="techhaven-footer mt-5" style="background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%); border-top: 3px solid; border-image: linear-gradient(90deg, #667eea 0%, #764ba2 100%) 1;">
+    {% block footer %}
+
+    {# Main Footer Content #}
+    <div class="container py-5">
+        <div class="row">
+
+            {# Company Info Section #}
+            <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+                {% block footer_company %}
+                <div class="footer-brand mb-3">
+                    <span class="brand-icon-wrapper mr-2" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 8px; padding: 6px 10px; display: inline-flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-microchip text-white"></i>
+                    </span>
+                    <span style="font-size: 1.5rem; font-weight: 700;">
+                        <span style="color: #343a40;">Tech</span><span style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Haven</span>
+                    </span>
+                </div>
+                <p class="text-muted mb-3" style="line-height: 1.7;">
+                    {% trans "Your premier destination for cutting-edge technology and electronics. We bring tomorrow's innovation to your doorstep today." %}
+                </p>
+                <div class="footer-contact">
+                    <p class="mb-2">
+                        <i class="fas fa-map-marker-alt mr-2" style="color: #667eea; width: 20px;"></i>
+                        <span class="text-muted">{% trans "123 Tech Boulevard, Silicon Valley, CA 94025" %}</span>
+                    </p>
+                    <p class="mb-2">
+                        <i class="fas fa-phone-alt mr-2" style="color: #667eea; width: 20px;"></i>
+                        <a href="tel:+1-555-TECH-HUB" class="text-muted text-decoration-none">(555) TECH-HUB</a>
+                    </p>
+                    <p class="mb-0">
+                        <i class="fas fa-envelope mr-2" style="color: #667eea; width: 20px;"></i>
+                        <a href="mailto:hello@techhaven.store" class="text-muted text-decoration-none">hello@techhaven.store</a>
+                    </p>
+                </div>
+                {% endblock %}
+            </div>
+
+            {# Quick Links Section #}
+            <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                {% block footer_quicklinks %}
+                <h5 class="footer-heading mb-3" style="font-weight: 600; color: #343a40; position: relative; padding-bottom: 10px;">
+                    {% trans "Quick Links" %}
+                    <span style="position: absolute; bottom: 0; left: 0; width: 30px; height: 2px; background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);"></span>
+                </h5>
+                <ul class="list-unstyled footer-links">
+                    <li class="mb-2">
+                        <a href="{% url 'catalogue:index' %}" class="text-muted text-decoration-none footer-link">
+                            <i class="fas fa-chevron-right mr-2" style="font-size: 0.7rem; color: #667eea;"></i>{% trans "Shop All" %}
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="{% url 'offer:list' %}" class="text-muted text-decoration-none footer-link">
+                            <i class="fas fa-chevron-right mr-2" style="font-size: 0.7rem; color: #667eea;"></i>{% trans "Special Offers" %}
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#" class="text-muted text-decoration-none footer-link">
+                            <i class="fas fa-chevron-right mr-2" style="font-size: 0.7rem; color: #667eea;"></i>{% trans "New Arrivals" %}
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#" class="text-muted text-decoration-none footer-link">
+                            <i class="fas fa-chevron-right mr-2" style="font-size: 0.7rem; color: #667eea;"></i>{% trans "Best Sellers" %}
+                        </a>
+                    </li>
+                </ul>
+                {% endblock %}
+            </div>
+
+            {# Customer Service Section #}
+            <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                {% block footer_support %}
+                <h5 class="footer-heading mb-3" style="font-weight: 600; color: #343a40; position: relative; padding-bottom: 10px;">
+                    {% trans "Support" %}
+                    <span style="position: absolute; bottom: 0; left: 0; width: 30px; height: 2px; background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);"></span>
+                </h5>
+                <ul class="list-unstyled footer-links">
+                    <li class="mb-2">
+                        <a href="#" class="text-muted text-decoration-none footer-link">
+                            <i class="fas fa-chevron-right mr-2" style="font-size: 0.7rem; color: #667eea;"></i>{% trans "About Us" %}
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#" class="text-muted text-decoration-none footer-link">
+                            <i class="fas fa-chevron-right mr-2" style="font-size: 0.7rem; color: #667eea;"></i>{% trans "Contact" %}
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#" class="text-muted text-decoration-none footer-link">
+                            <i class="fas fa-chevron-right mr-2" style="font-size: 0.7rem; color: #667eea;"></i>{% trans "FAQ" %}
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#" class="text-muted text-decoration-none footer-link">
+                            <i class="fas fa-chevron-right mr-2" style="font-size: 0.7rem; color: #667eea;"></i>{% trans "Shipping Info" %}
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#" class="text-muted text-decoration-none footer-link">
+                            <i class="fas fa-chevron-right mr-2" style="font-size: 0.7rem; color: #667eea;"></i>{% trans "Returns" %}
+                        </a>
+                    </li>
+                </ul>
+                {% endblock %}
+            </div>
+
+            {# Newsletter Section #}
+            <div class="col-lg-4 col-md-6">
+                {% block footer_newsletter %}
+                <h5 class="footer-heading mb-3" style="font-weight: 600; color: #343a40; position: relative; padding-bottom: 10px;">
+                    {% trans "Stay Connected" %}
+                    <span style="position: absolute; bottom: 0; left: 0; width: 30px; height: 2px; background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);"></span>
+                </h5>
+                <p class="text-muted mb-3">{% trans "Subscribe to our newsletter for exclusive deals, tech news, and updates." %}</p>
+
+                {# Newsletter Signup Form Placeholder #}
+                <form class="newsletter-form mb-4">
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="{% trans 'Enter your email' %}" style="border-radius: 25px 0 0 25px; border: 2px solid #e9ecef; border-right: none; padding: 12px 20px;">
+                        <div class="input-group-append">
+                            <button class="btn" type="button" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; border-radius: 0 25px 25px 0; padding: 12px 25px; font-weight: 500;">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+
+                {# Social Media Icons #}
+                <h6 class="mb-3" style="font-weight: 600; color: #343a40;">{% trans "Follow Us" %}</h6>
+                <div class="social-icons">
+                    <a href="#" class="social-icon mr-2" style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: #f8f9fa; color: #667eea; text-decoration: none; transition: all 0.3s ease; border: 1px solid #e9ecef;">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-icon mr-2" style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: #f8f9fa; color: #667eea; text-decoration: none; transition: all 0.3s ease; border: 1px solid #e9ecef;">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-icon mr-2" style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: #f8f9fa; color: #667eea; text-decoration: none; transition: all 0.3s ease; border: 1px solid #e9ecef;">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-icon mr-2" style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: #f8f9fa; color: #667eea; text-decoration: none; transition: all 0.3s ease; border: 1px solid #e9ecef;">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="#" class="social-icon" style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: #f8f9fa; color: #667eea; text-decoration: none; transition: all 0.3s ease; border: 1px solid #e9ecef;">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+                {% endblock %}
+            </div>
+
+        </div>
+    </div>
+
+    {# Trust Badges Section #}
+    {% block footer_trust_badges %}
+    <div class="container pb-4">
+        <div class="row">
+            <div class="col-12">
+                <div class="d-flex flex-wrap justify-content-center align-items-center py-3" style="border-top: 1px solid #dee2e6; border-bottom: 1px solid #dee2e6;">
+                    <div class="trust-badge mx-3 my-2 text-center">
+                        <i class="fas fa-shipping-fast mb-2" style="font-size: 1.5rem; color: #667eea;"></i>
+                        <p class="mb-0 small text-muted">{% trans "Free Shipping" %}<br><span style="font-size: 0.75rem;">{% trans "Orders $50+" %}</span></p>
+                    </div>
+                    <div class="trust-badge mx-3 my-2 text-center">
+                        <i class="fas fa-shield-alt mb-2" style="font-size: 1.5rem; color: #667eea;"></i>
+                        <p class="mb-0 small text-muted">{% trans "Secure Payment" %}<br><span style="font-size: 0.75rem;">{% trans "256-bit SSL" %}</span></p>
+                    </div>
+                    <div class="trust-badge mx-3 my-2 text-center">
+                        <i class="fas fa-undo-alt mb-2" style="font-size: 1.5rem; color: #667eea;"></i>
+                        <p class="mb-0 small text-muted">{% trans "Easy Returns" %}<br><span style="font-size: 0.75rem;">{% trans "30-Day Policy" %}</span></p>
+                    </div>
+                    <div class="trust-badge mx-3 my-2 text-center">
+                        <i class="fas fa-headset mb-2" style="font-size: 1.5rem; color: #667eea;"></i>
+                        <p class="mb-0 small text-muted">{% trans "24/7 Support" %}<br><span style="font-size: 0.75rem;">{% trans "Expert Help" %}</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endblock %}
+
+    {# Bottom Bar - Copyright #}
+    {% block footer_bottom %}
+    <div style="background: #343a40;">
+        <div class="container py-3">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-left mb-2 mb-md-0">
+                    <p class="mb-0 small" style="color: #adb5bd;">
+                        &copy; {% now "Y" %} <strong style="color: #fff;">TechHaven</strong>. {% trans "All rights reserved." %}
+                    </p>
+                </div>
+                <div class="col-md-6 text-center text-md-right">
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa mx-1" style="font-size: 1.5rem; color: #adb5bd;"></i>
+                        <i class="fab fa-cc-mastercard mx-1" style="font-size: 1.5rem; color: #adb5bd;"></i>
+                        <i class="fab fa-cc-amex mx-1" style="font-size: 1.5rem; color: #adb5bd;"></i>
+                        <i class="fab fa-cc-paypal mx-1" style="font-size: 1.5rem; color: #adb5bd;"></i>
+                        <i class="fab fa-cc-apple-pay mx-1" style="font-size: 1.5rem; color: #adb5bd;"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endblock %}
+
+    {% endblock %}
+</footer>
+
+<style>
+    .footer-link:hover {
+        color: #667eea !important;
+        padding-left: 5px;
+        transition: all 0.3s ease;
+    }
+    .social-icon:hover {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+        color: white !important;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+    }
+</style>

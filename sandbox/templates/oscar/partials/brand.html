@@ -1,0 +1,22 @@
+{% load i18n %}
+{# TechHaven - Modern Tech Store Brand Header #}
+<div class="col-sm-6 h1">
+    <a href="{{ homepage_url }}" class="text-decoration-none d-flex align-items-center">
+        {% block brand_logo %}
+        <span class="brand-icon-wrapper mr-2" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 12px; padding: 8px 12px; display: inline-flex; align-items: center; justify-content: center;">
+            <i class="fas fa-microchip text-white" style="font-size: 1.5rem;"></i>
+        </span>
+        {% endblock %}
+        {% block brand_title %}
+        <span class="brand-text">
+            <span style="font-weight: 700; color: #343a40; letter-spacing: -0.5px;">Tech</span><span style="font-weight: 700; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; letter-spacing: -0.5px;">Haven</span>
+        </span>
+        {% endblock %}
+    </a>
+    {% block brand_tagline %}
+    <small class="d-none d-md-inline-block ml-2" style="font-size: 0.9rem; color: #6c757d; font-weight: 400;">
+        <span class="mx-2" style="color: #dee2e6;">|</span>
+        {% trans "Your Gateway to Tomorrow's Tech" %}
+    </small>
+    {% endblock %}
+</div>

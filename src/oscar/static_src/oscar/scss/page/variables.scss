@@ -1,0 +1,42 @@
+// TechHaven Custom Theme Colors
+$primary: #2563eb;        // Modern blue
+$secondary: #1e293b;      // Dark slate
+$success: #10b981;        // Emerald green
+$info: #06b6d4;           // Cyan
+$warning: #f59e0b;        // Amber
+$danger: #ef4444;         // Red
+$light: #f8fafc;          // Very light gray
+$dark: #0f172a;           // Very dark slate
+
+// Custom variables
+$techhaven-gradient: linear-gradient(135deg, $primary 0%, #7c3aed 100%);
+$hero-bg: $secondary;
+$navbar-bg: $dark;
+$footer-bg: $secondary;
+$card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+
+// Overridden Bootstrap4 variables
+// -------------------------------
+
+$font-size-base:              1rem; // The value copied from Bootstrap (assumes the browser default, typically `16px`)
+
+$h1-font-size:                $font-size-base * 2.125;  // 34px
+$h2-font-size:                $font-size-base * 1.75;   // 28px
+$h3-font-size:                $font-size-base * 1.25;   // 20px
+$h4-font-size:                $font-size-base * 1.125;  // 18px
+$h5-font-size:                $font-size-base;          // 16px
+
+
+// Custom variables
+// ----------------
+
+$image-container-height:      165px; // Image height
+
+$form-actions-bg-color:       #f8f9fa; // Bootstrap's `$gray-100`
+$form-actions-border-color:   #e9ecef; // Bootstrap's `$gray-200`
+
+$base-margin-bottom:          1rem !default;
+
+$rated-star-color:            #ffc107; // Bootstrap's `$yellow`
+
+$font-size-small:             $font-size-base * 0.75;   // 12px
